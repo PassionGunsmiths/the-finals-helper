@@ -1,82 +1,107 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=8B0000&center=true&vCenter=true&width=1100&height=130&lines=WILL+TO+LIVE+ONLINE+HACK+2026;ESP+%7C+AIM+%7C+LOOT;SEE+THEM+FIRST" alt="Will To Live Online Hack 2026" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=500&color=FFD700&center=true&vCenter=true&width=1100&height=130&lines=THE+FINALS+HACK+2026;AIMBOT+%7C+ESP+%7C+RADAR;DOMINATE+THE+ARENA" alt="THE FINALS Hack 2026" />
 
 <br/>
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/81624c68-c7e5-4f63-8a4c-740fe2159a03" />
 
-<img src="https://img.shields.io/badge/Status-WORKING-8B0000?style=for-the-badge&labelColor=1A1A1A" />
-<img src="https://img.shields.io/badge/Version-v1.0--2026-1A1A1A?style=for-the-badge&labelColor=8B0000" />
-<img src="https://img.shields.io/badge/Platform-Windows_10%2F11-8B0000?style=for-the-badge&labelColor=1A1A1A" />
-<img src="https://img.shields.io/badge/Type-Private_Cheat-1A1A1A?style=for-the-badge&labelColor=8B0000" />
-<img src="https://img.shields.io/badge/Key_System-YES-8B0000?style=for-the-badge&labelColor=1A1A1A" />
-<img src="https://img.shields.io/badge/Steam_%2F_VK_Play-1A1A1A?style=for-the-badge&labelColor=8B0000" />
+<img src="https://img.shields.io/badge/Status-WORKING-FFD700?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/Version-v2.0--2026-1A1A1A?style=for-the-badge&labelColor=FFD700" />
+<img src="https://img.shields.io/badge/Platform-Windows_10%2F11-FFD700?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/Type-Cheat-1A1A1A?style=for-the-badge&labelColor=FFD700" />
+<img src="https://img.shields.io/badge/Price-FREE-FFD700?style=for-the-badge&labelColor=1A1A1A" />
+<img src="https://img.shields.io/badge/Steam_%2F_Epic-1A1A1A?style=for-the-badge&labelColor=FFD700" />
 
 </div>
 
 <br/>
 
-# 🩸 WILL TO LIVE ONLINE HACK 2026
+# 🏆 THE FINALS HACK 2026
 
-**Private Cheat. ESP, Aim, Loot Awareness.**
+**Free Cheat. Aimbot, ESP, Radar.**
 
-Works on PC. Steam / VK Play. Key required.
+Works on PC. Steam / Epic. Completely free.
 
 ---
 
 ## 📖 About
 
-Will To Live Online is a hardcore post-apocalyptic MMORPG shooter — another player is more dangerous than any mutant, and a loot run can end without a return [citation:1]. This private cheat gives you the awareness that the wasteland takes away: player ESP with visible/hidden color coding, smooth aim with separate horizontal and vertical smoothing, and target tracking that doesn't get distracted by mobs.
+THE FINALS is Embark's chaotic destruction shooter — cashouts, collapsing buildings, and three-player squads fighting for the spotlight. This cheat gives you the edge that raw aim can't: **humanized aimbot** with FOV and bone selection, **player ESP** with skeletons and health bars, and a **configurable radar** so you always know where the cashout is going.
 
-**Private Cheat.** Run from USB, activate your key, and the menu opens in-game.
+**Free Cheat.** Run the loader and the menu opens in-game. No key, no subscription.
 
 ---
 
 ## 🔗 Download
 
-[![Download Will To Live Hack 2026](https://img.shields.io/badge/DOWNLOAD-HERE-8B0000?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
+[![Download THE FINALS Hack 2026](https://img.shields.io/badge/DOWNLOAD-FREE-FFD700?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
 
 ---
 
 ## 🚀 How To Use
 
 1. Download the archive from the link above
-2. Extract to a **USB flash drive** (required for this build)
-3. Run the loader as Administrator
-4. Launch **Will To Live Online** via Steam or VK Play
-5. Activate your key when prompted
+2. Extract to any folder
+3. **Disable Windows Defender real-time protection** (add exclusion)
+4. Run the loader as Administrator
+5. Launch **THE FINALS** via Steam or Epic
 6. Press **INSERT** to open the menu
 7. Toggle your features
 
-**Note:** Subscription time starts at activation. Game patches freeze the timer [citation:1].
+**Note:** Close all background tools (AutoHotkey, Cheat Engine, macros) before launching.
 
 ---
 
 ## 🔥 Features
 
-### ESP & Awareness
-- **Player ESP** — See players through walls
-- **Visible / Hidden Color Coding** — Different colors for targets in the open vs behind cover, so you don't give yourself away by shooting a wall [citation:1]
-- **Distance Display** — Know how far every target is
-- **Player Highlighting** — Track people instead of getting distracted by mobs [citation:1]
+### Aimbot
+- **Enable / Always** — Toggle and always-on mode
+- **Visibility Check** — Only locks onto visible targets
+- **FOV Controls** — Draw FOV border and background
+- **Bone Selection** — Head, chest, body, or legs
+- **Smoothness** — Humanized aim speed
+- **Max Distance** — Limit target range
+- **First / Second Keybind** — Custom activation keys
 
-### Aim
-- **Aim Assist** — Crosshair movement tuned to not look mechanical [citation:1]
-- **Horizontal / Vertical Smoothing** — Separate sliders for each axis [citation:1]
-- **Target Players Only** — Locks onto people, ignores mutants [citation:1]
+### Player ESP
+- **Bounding Box** — See players through walls
+- **Skeleton** — Live bone tracking, follows animations
+- **Health Bar** — Know who's weak
+- **Line to Enemy** — Snaplines for instant direction
+- **Name / Distance** — Identify targets at a glance
+- **View Line** — See where enemies are looking
+- **Draw Bots** — Separate color for AI
+- **Draw Teammates** — Squad awareness
+- **Visibility Check** — Only draw visible targets
+- **Max Distance** — Filter far targets
 
-### Utility
-- **USB Launch** — Runs from external drive, keeps the cheat off your main system [citation:1]
-- **Russian / English Menu** — Full localization [citation:1]
+### Radar
+- **Enable** — Mini-map overlay
+- **Show Distance** — Range indicators
+- **Zoom / Size** — Adjustable scale
+- **Distance Transparency** — Fade far targets
+- **Color Outline / Background** — Custom colors
+- **Show Player / AI / Team** — Entity filters
+
+### Settings & Config
+- **Menu Keybind** — Change INSERT to anything
+- **Unload Keybind** — Quick panic button
+- **DPI Scale / FPS Limit** — Performance tuning
+- **Theme / Watermark** — Customization
+- **Config System** — Create, save, load, share profiles
+- **Shared Configs** — Load friend's settings via unique key
 
 ---
 
 ## ⚙️ Built-In Modes
 
-**Scout Mode** — Player ESP + Distance Display. See everyone before they see you.
+**Cashout Mode** — Aimbot + Player ESP + Radar. Win every fight at the objective.
 
-**Hunter Mode** — Aim Assist + Target Players Only + Highlighting. Win every firefight.
+**Scout Mode** — Player ESP + Skeleton + View Line. See rotations before they happen.
 
-**Ghost Mode** — ESP + USB Launch. Stay invisible, stay safe.
+**Ghost Mode** — ESP only, aimbot off. Watch, don't touch.
+
+**Ranked Mode** — Smoothness high, FOV small. Look human, climb fast.
 
 ---
 
@@ -84,21 +109,29 @@ Will To Live Online is a hardcore post-apocalyptic MMORPG shooter — another pl
 
 | Module | Status |
 |--------|--------|
+| Aimbot | ✅ |
+| Visibility Check | ✅ |
+| Bone Selection | ✅ |
+| Smoothness | ✅ |
 | Player ESP | ✅ |
-| Visible / Hidden Colors | ✅ |
-| Distance Display | ✅ |
-| Player Highlighting | ✅ |
-| Aim Assist | ✅ |
-| Horizontal / Vertical Smoothing | ✅ |
-| Target Players Only | ✅ |
-| USB Launch | ✅ |
-| Russian / English Menu | ✅ |
+| Skeleton | ✅ |
+| Health Bar | ✅ |
+| Snaplines | ✅ |
+| View Line | ✅ |
+| Bot ESP | ✅ |
+| Teammate ESP | ✅ |
+| Radar | ✅ |
+| Config System | ✅ |
+| Shared Configs | ✅ |
+| Streamproof | ✅ |
 
 ---
 
 ## 📜 Changelog
 
-**v1.0.0** — Will To Live Online Private Cheat released. Player ESP with visible/hidden colors, smooth aim, target tracking. USB required. Subscription-based.
+**v2.0.0** — THE FINALS Hack released. Aimbot with visibility check and bone selection, Player ESP with skeletons and health bars, configurable radar, config sharing. Free forever.
+
+**v1.0.0** — Initial release.
 
 ---
 
@@ -106,9 +139,9 @@ Will To Live Online is a hardcore post-apocalyptic MMORPG shooter — another pl
 
 | Platform | Status |
 |----------|--------|
-| Windows 10/11 (all builds) | ✅ Working |
+| Windows 10/11 (64-bit) | ✅ Working |
 | Steam | ✅ Working |
-| VK Play | ✅ Working |
+| Epic Games | ✅ Working |
 
 ---
 
@@ -118,46 +151,43 @@ Will To Live Online is a hardcore post-apocalyptic MMORPG shooter — another pl
 |-----------|---------|
 | OS | Windows 10/11 (64-bit) |
 | Game Version | Latest patch |
-| USB Flash Drive | **Required** |
 | Rights | Administrator |
 
 ---
 
 ## ❓ FAQ
 
-**Q: What is Will To Live Online?** — A post-apocalyptic MMORPG shooter by AlphaSoft. Open world, factions, mutants, and other players who will kill you for loot [citation:3][citation:6].
+**Q: What is THE FINALS?** — Embark's team-based destruction shooter. Cashouts, collapsing maps, and squad combat.
 
-**Q: Is this free?** — No. This is a private subscription-based cheat. Plans start at 1 day, with weekly and monthly options [citation:1].
+**Q: Is this free?** — Yes. Completely free. No key, no subscription, no hidden payments.
 
-**Q: Why USB?** — This build launches from a USB flash drive to keep the cheat off your main system. It's a requirement, not an option [citation:1].
+**Q: Does it always work?** — Yes. Updated after every game patch to stay working.
 
-**Q: Does it have loot ESP?** — No. This build focuses on players and aim, not loot. The developer explicitly states this [citation:1].
+**Q: Why does my anti-cheat flag errors?** — The game detects AutoHotkey, Cheat Engine, and macros. Close all background tools before launching.
 
-**Q: Will I get banned?** — No guarantees. The community is small and reports work fast. Play with restraint [citation:1].
-
-**Q: What makes this different from free cheats?** — There are no free public cheats for Will To Live Online. This is a private build with smooth aim and color-coded ESP [citation:1].
+**Q: What makes this different from other cheats?** — Free, updated after every patch, humanized aimbot and streamproof ESP. No other free cheat for THE FINALS offers the same package.
 
 ---
 
-## 📥 Download Will To Live Online Hack 2026
+## 📥 Download THE FINALS Hack 2026
 
-[![Download Now](https://img.shields.io/badge/DOWNLOAD-HERE-8B0000?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
+[![Download Now](https://img.shields.io/badge/DOWNLOAD-FREE-FFD700?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
 
 ---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=34&pause=500&color=8B0000&center=true&vCenter=true&width=1000&height=80&lines=THANK+YOU+FOR+USING+WTL+HACK;SEE+THEM+FIRST;STAY+ALIVE" alt="Thank you" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=34&pause=500&color=FFD700&center=true&vCenter=true&width=1000&height=80&lines=THANK+YOU+FOR+USING+TF+HACK;DOMINATE+THE+ARENA;100%25+FREE" alt="Thank you" />
 
 <br/>
 
-[![Discord](https://img.shields.io/badge/Discord-Join_Server-8B0000?style=for-the-badge&logo=discord&logoColor=1A1A1A)](https://discord.gg/wtl)
-[![Telegram](https://img.shields.io/badge/Telegram-Join_Channel-1A1A1A?style=for-the-badge&logo=telegram&logoColor=8B0000)](https://t.me/wtl)
+[![Discord](https://img.shields.io/badge/Discord-Join_Server-FFD700?style=for-the-badge&logo=discord&logoColor=1A1A1A)](https://discord.gg/thefinals)
+[![Telegram](https://img.shields.io/badge/Telegram-Join_Channel-1A1A1A?style=for-the-badge&logo=telegram&logoColor=FFD700)](https://t.me/thefinals)
 
 <br/>
 
-[![License](https://img.shields.io/badge/License-Private-8B0000?style=flat-square&logo=github&labelColor=1A1A1A)](https://github.com)
-[![Status](https://img.shields.io/badge/Status-WORKING-1A1A1A?style=flat-square&labelColor=8B0000)](https://github.com)
-[![Version](https://img.shields.io/badge/Version-v1.0.0-8B0000?style=flat-square&labelColor=1A1A1A)](https://github.com)
+[![License](https://img.shields.io/badge/License-Free-FFD700?style=flat-square&logo=github&labelColor=1A1A1A)](https://github.com)
+[![Status](https://img.shields.io/badge/Status-WORKING-1A1A1A?style=flat-square&labelColor=FFD700)](https://github.com)
+[![Version](https://img.shields.io/badge/Version-v2.0.0-FFD700?style=flat-square&labelColor=1A1A1A)](https://github.com)
 
 </div>
